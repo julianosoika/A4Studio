@@ -1,0 +1,6 @@
+{
+  "name": "Deffine Radio",
+  "description": "Deffine Web Radio - Sintonize com o DJ Alien, ajuste o fader de volume Master e fale no WhatsApp!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
